@@ -53,12 +53,25 @@ export default function Home() {
             <a href="#footer" className="hover:text-orange-500">Contact</a>
           </nav>
 
-          <div className="flex items-center gap-4">
-            <span className="text-sm font-semibold">♡ Wishlist</span>
-            <button className="relative bg-black text-white px-4 py-2 rounded-full text-sm">
-              🛒 Cart ({cart.length})
-            </button>
-          </div>
+          <div className="flex items-center gap-3">
+  <a
+    href="/login"
+    className="text-sm font-semibold hover:text-orange-500"
+  >
+    Login
+  </a>
+
+  <a
+    href="/register"
+    className="bg-orange-500 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-orange-600 transition"
+  >
+    Register
+  </a>
+
+  <button className="relative bg-black text-white px-4 py-2 rounded-full text-sm">
+    🛒 Cart ({cart.length})
+  </button>
+</div>
         </div>
       </header>
 
