@@ -13,7 +13,7 @@ export default function RegisterPage() {
 
         {/* Illustration */}
         <section className="bg-[#eee9df] p-8 md:p-12 flex flex-col justify-between min-h-[600px]">
-          <Link href="/" className="text-2xl font-black">
+          <Link href="/" className="text-2xl font-black text-[#242b35]">
             ALVEA<span className="text-orange-500">MART.</span>
           </Link>
 
@@ -80,21 +80,31 @@ export default function RegisterPage() {
 
             <form onSubmit={(e) => e.preventDefault()} className="space-y-4">
               <div>
-                <label className="block text-sm font-semibold mb-2">Full Name</label>
+                <label className="block text-sm font-semibold mb-2 text-gray-900">Full Name</label>
                 <input type="text" required placeholder="Your full name"
-                  className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3.5 outline-none focus:border-orange-500"/>
+                  className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3.5 outline-none focus:border-orange-500 text-gray-900 placeholder:text-gray-400"
               </div>
 
               <div>
-                <label className="block text-sm font-semibold mb-2">Email Address</label>
-                <input type="email" required placeholder="you@example.com"
-                  className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3.5 outline-none focus:border-orange-500"/>
+                <label className="block text-sm font-semibold mb-2 text-gray-900">Email Address</label>
+<input
+  type="email"
+  required
+  placeholder="you@example.com"
+  className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3.5 outline-none focus:border-orange-500 text-gray-900 placeholder:text-gray-400"
+/>
               </div>
 
               <div>
-                <label className="block text-sm font-semibold mb-2">Phone Number</label>
-                <input type="tel" required placeholder="+880 1XXXXXXXXX"
-                  className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3.5 outline-none focus:border-orange-500"/>
+                <label className="block text-sm font-semibold mb-2 text-gray-900">
+  Phone Number
+</label>
+<input
+  type="tel"
+  required
+  placeholder="+880 1XXXXXXXXX"
+  className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3.5 outline-none focus:border-orange-500 text-gray-900 placeholder:text-gray-400"
+/>
               </div>
 
               <div>
