@@ -78,7 +78,7 @@ export default function RegisterPage() {
               Enter your details to become a member of AlveaMart.
             </p>
 
-            <form onSubmit={(e) => e.preventDefault()} className="space-y-4">
+            <form onSubmit={handleRegister} className="space-y-4">
               <div>
                 <label className="block text-sm font-semibold mb-2 text-gray-900">Full Name</label>
                 <input type="text" required placeholder="Your full name"
